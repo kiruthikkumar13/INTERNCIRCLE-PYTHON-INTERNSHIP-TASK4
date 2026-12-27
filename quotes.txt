@@ -1,0 +1,91 @@
+
+WEB SCRAPER FOR HEADLINES AND QUOTES
+=====================================
+
+Source: https://quotes.toscrape.com/
+
+Total sample records: 20
+
+Quote 1
+Author: Albert Einstein
+Tags: change, deep-thoughts, thinking, world
+
+Quote 2
+Author: J.K. Rowling
+Tags: abilities, choices
+
+Quote 3
+Author: Albert Einstein
+Tags: inspirational, life, live, miracle, miracles
+
+Quote 4
+Author: Jane Austen
+Tags: aliteracy, books, classic, humor
+
+Quote 5
+Author: Marilyn Monroe
+Tags: be-yourself, inspirational
+
+Quote 6
+Author: Albert Einstein
+Tags: adulthood, success, value
+
+Quote 7
+Author: Andre Gide
+Tags: life, love
+
+Quote 8
+Author: Thomas A. Edison
+Tags: edison, failure, inspirational, paraphrased
+
+Quote 9
+Author: Eleanor Roosevelt
+Tags: misattributed-eleanor-roosevelt
+
+Quote 10
+Author: Steve Martin
+Tags: humor, obvious, simile
+
+Quote 11
+Author: Marilyn Monroe
+Tags: friends, heartbreak, inspirational, life, love, mistakes
+
+Quote 12
+Author: J.K. Rowling
+Tags: courage, friends
+
+Quote 13
+Author: Albert Einstein
+Tags: simplicity, understand
+
+Quote 14
+Author: Bob Marley
+Tags: love
+
+Quote 15
+Author: Pablo Neruda
+Tags: love, poetry
+
+Quote 16
+Author: Marilyn Monroe
+Tags: attributed-no-source
+
+Quote 17
+Author: Paulo Coelho
+Tags: dreams, inspirational, work
+
+Quote 18
+Author: Charles Bukowski
+Tags: humor
+
+Quote 19
+Author: Terry Pratchett
+Tags: humor, open-mind, thinking
+
+Quote 20
+Author: Dr. Seuss
+Tags: thinking
+
+=====================================
+END OF SAMPLE DATA
+=====================================
